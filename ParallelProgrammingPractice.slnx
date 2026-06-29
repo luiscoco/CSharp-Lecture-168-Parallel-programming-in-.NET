@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ParallelProgrammingPlayground/ParallelProgrammingPlayground.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ParallelProgrammingPlayground.Tests/ParallelProgrammingPlayground.Tests.csproj" />
+  </Folder>
+</Solution>

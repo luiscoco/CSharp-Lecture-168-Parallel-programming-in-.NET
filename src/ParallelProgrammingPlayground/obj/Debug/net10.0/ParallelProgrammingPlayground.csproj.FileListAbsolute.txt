@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\bin\Debug\net10.0\ParallelProgrammingPlayground.exe
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\bin\Debug\net10.0\ParallelProgrammingPlayground.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\bin\Debug\net10.0\ParallelProgrammingPlayground.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\bin\Debug\net10.0\ParallelProgrammingPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\bin\Debug\net10.0\ParallelProgrammingPlayground.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\refint\ParallelProgrammingPlayground.dll
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ParallelProgrammingPlayground.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 168 - Parallel programming in .NET\src\ParallelProgrammingPlayground\obj\Debug\net10.0\ref\ParallelProgrammingPlayground.dll
